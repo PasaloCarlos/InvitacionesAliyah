@@ -263,25 +263,10 @@
     var musicStage = document.getElementById("musicStage");
     var musicGif = document.getElementById("musicGif");
 
-    var gifIndex = 0;
-    var gifTimer = null;
     var partyTimer = null;
 
     function pickRandomIndex() {
       return Math.floor(Math.random() * c.music.gifPlaylist.length);
-    }
-
-    function setGifFrame(idx) {
-      musicGif.src = c.music.gifPlaylist[idx].src + "?v=" + Date.now();
-    }
-
-    function scheduleNextGif() {
-      var current = c.music.gifPlaylist[gifIndex];
-      setGifFrame(gifIndex);
-      gifTimer = setTimeout(function () {
-        gifIndex = pickRandomIndex();
-        scheduleNextGif();
-      }, current.durationMs);
     }
 
     function spawnPartyGif() {
@@ -308,22 +293,15 @@
     function startGifRotation() {
       stopGifRotation();
       musicStage.classList.add("active");
-      gifIndex = pickRandomIndex();
-      scheduleNextGif();
+      // Music-stage shows the first GIF in the playlist (no rotation).
+      musicGif.src = c.music.gifPlaylist[0].src + "?v=" + Date.now();
       schedulePartyGif();
     }
 
     function stopGifRotation() {
-      if (gifTimer) { clearTimeout(gifTimer); gifTimer = null; }
       if (partyTimer) { clearTimeout(partyTimer); partyTimer = null; }
       musicStage.classList.remove("active");
     }
-
-    musicGif.addEventListener("error", function () {
-      if (c.music.gifPlaylist.length > 1) {
-        gifIndex = pickRandomIndex();
-      }
-    });
 
     musicToggle.addEventListener("click", function () {
       if (audioEl.paused) {
