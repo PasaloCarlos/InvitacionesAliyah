@@ -41,8 +41,8 @@ window.eventConfig = {
       {
         title: "Playa La Jungla, Guanica",
         description: "Tan pronto salgamos del punto de encuentro nos tiramos directo pa esta playa, tiene un costo de $2 por persona la entrada pero el parking esta easy.",
-        mapUrl: null,
-        mapLinkText: null,
+        mapUrl: "https://maps.app.goo.gl/LEByiphFXfDEHKxL9",
+        mapLinkText: "Abrir el pin",
         hoverGif: null
       }
     ]
