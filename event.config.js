@@ -8,7 +8,7 @@ window.eventConfig = {
     heroTitle: "Roadtrip de Yoma",
     heroSubtitle: "Pronto agrego mas spots para que vayan viendo :)",
     eyebrow: "Pal cumple de Yoma",
-    meetingPoint: "Domingo 24 de mayo · 9:00 AM"
+    meetingPoint: "Domingo 24 de mayo"
   },
 
   theme: {
@@ -54,21 +54,11 @@ window.eventConfig = {
     playButtonLabel: "🎉 Dale Play 🎉",
     pauseButtonLabel: "Pausa",
     gifPlaylist: [
-      { src: "assets/wave-1.gif", durationMs: 3000 },
-      { src: "assets/wave-2.gif", durationMs: 3000 }
+      { src: "assets/dancing-cat-dance.gif", durationMs: 3000 }
     ]
   },
 
   rsvp: { enabled: false },
 
-  countdown: {
-    enabled: true,
-    target: { fixedDate: "2026-05-24T09:00:00" },
-    kicker: "Cuenta regresiva",
-    title: "Pal cumple de Yoma",
-    photo: null,
-    calculatingLabel: "Calculando...",
-    arrivedLabel: "¡Llegó el día!",
-    closeAriaLabel: "Cerrar"
-  }
+  countdown: { enabled: false }
 };
