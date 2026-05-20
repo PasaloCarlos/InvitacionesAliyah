@@ -50,8 +50,8 @@ window.eventConfig = {
 
   music: {
     enabled: true,
-    audioSrc: "assets/song.mp3",
-    playButtonLabel: "🌊 Dale Play 🌊",
+    audioSrc: "assets/Jowell%20y%20Randy%20-%20Mi%20Cumplea%C3%B1os%20%28Remix%29%20ft.%20Watussi%2C%20OG%20Black%20Y%20El%20Alfa%20%5BOfficial%20Audio%5D.mp3",
+    playButtonLabel: "🎉 Dale Play 🎉",
     pauseButtonLabel: "Pausa",
     gifPlaylist: [
       { src: "assets/wave-1.gif", durationMs: 3000 },
