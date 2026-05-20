@@ -257,6 +257,7 @@
     var audioEl = document.querySelector("[data-audio]");
     var source = audioEl.querySelector("source");
     source.src = c.music.audioSrc;
+    audioEl.load();
 
     var musicToggle = document.getElementById("musicToggle");
     var musicStage = document.getElementById("musicStage");

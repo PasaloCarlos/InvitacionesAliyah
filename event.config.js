@@ -13,24 +13,24 @@ window.eventConfig = {
 
   theme: {
     palette: {
-      primary: "#f0c987",
-      primaryDeep: "#c98f50",
-      accent: "#5ab8d6",
-      accentPale: "#cbedf7",
-      ink: "#1a1410",
-      text: "#1a1410",
-      muted: "#3d2f24",
-      line: "rgba(26, 20, 16, 0.2)",
-      card: "rgba(255, 247, 230, 0.78)"
+      primary: "#e8c896",
+      primaryDeep: "#b8895c",
+      accent: "#8ec5d9",
+      accentPale: "#e8f3f8",
+      ink: "#3d2f24",
+      text: "#3d2f24",
+      muted: "#7a6856",
+      line: "rgba(61, 47, 36, 0.12)",
+      card: "rgba(253, 247, 234, 0.88)"
     },
     background:
-      "radial-gradient(circle at 15% 15%, rgba(255,255,255,0.7), transparent 28%), " +
-      "radial-gradient(circle at 85% 10%, rgba(90,184,214,0.55), transparent 35%), " +
-      "linear-gradient(145deg, #fce8c4, #b8e0f8 62%, #d8f1ff)",
+      "radial-gradient(ellipse at 50% 0%, #fef3dc, transparent 55%), " +
+      "radial-gradient(ellipse at 50% 100%, #b9dde9, transparent 60%), " +
+      "linear-gradient(180deg, #fbe9c4 0%, #f5deb3 35%, #d9ecf1 70%, #b9dde9 100%)",
     fonts: {
-      googleFontsUrl: "https://fonts.googleapis.com/css2?family=Pacifico&family=Lora:wght@400;500;700&display=swap",
-      display: "'Pacifico', cursive",
-      body: "'Lora', serif"
+      googleFontsUrl: "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap",
+      display: "'Quicksand', sans-serif",
+      body: "'Quicksand', sans-serif"
     }
   },
 
