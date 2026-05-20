@@ -1,19 +1,65 @@
-// event.config.js — hype/teaser mode for Yoma's Sunday birthday roadtrip.
-// proposal/music/rsvp are off; only the hero and a countdown to the event render.
-// When the plan firms up, flip toggles to true and fill in stops / music / RSVP.
+// event.config.js — Yoma's Sunday birthday roadtrip.
+// Currently has the first stop locked in; more stops coming. RSVP stays off
+// so the countdown modal still auto-opens on load (call it the "wow" moment).
 window.eventConfig = {
   meta: {
     lang: "es",
-    pageTitle: "Pal cumple de Yoma",
-    heroTitle: "Próximamente",
-    heroSubtitle: "Aqui estara el plan del roadtrip pal cumple de Yoma :)",
+    pageTitle: "Roadtrip pal cumple de Yoma",
+    heroTitle: "Roadtrip de Yoma",
+    heroSubtitle: "Pronto agrego mas spots para que vayan viendo :)",
     eyebrow: "Pal cumple de Yoma",
     meetingPoint: "Domingo 24 de mayo · 9:00 AM"
   },
 
-  proposal: { enabled: false },
-  music:    { enabled: false },
-  rsvp:     { enabled: false },
+  theme: {
+    palette: {
+      primary: "#f0c987",
+      primaryDeep: "#c98f50",
+      accent: "#5ab8d6",
+      accentPale: "#cbedf7",
+      ink: "#1a1410",
+      text: "#1a1410",
+      muted: "#3d2f24",
+      line: "rgba(26, 20, 16, 0.2)",
+      card: "rgba(255, 247, 230, 0.78)"
+    },
+    background:
+      "radial-gradient(circle at 15% 15%, rgba(255,255,255,0.7), transparent 28%), " +
+      "radial-gradient(circle at 85% 10%, rgba(90,184,214,0.55), transparent 35%), " +
+      "linear-gradient(145deg, #fce8c4, #b8e0f8 62%, #d8f1ff)",
+    fonts: {
+      googleFontsUrl: "https://fonts.googleapis.com/css2?family=Pacifico&family=Lora:wght@400;500;700&display=swap",
+      display: "'Pacifico', cursive",
+      body: "'Lora', serif"
+    }
+  },
+
+  proposal: {
+    enabled: true,
+    heading: "El plan",
+    stops: [
+      {
+        title: "Playa La Jungla, Guanica",
+        description: "Tan pronto salgamos del punto de encuentro nos tiramos directo pa esta playa, tiene un costo de $2 por persona la entrada pero el parking esta easy.",
+        mapUrl: null,
+        mapLinkText: null,
+        hoverGif: null
+      }
+    ]
+  },
+
+  music: {
+    enabled: true,
+    audioSrc: "assets/song.mp3",
+    playButtonLabel: "🌊 Dale Play 🌊",
+    pauseButtonLabel: "Pausa",
+    gifPlaylist: [
+      { src: "assets/wave-1.gif", durationMs: 3000 },
+      { src: "assets/wave-2.gif", durationMs: 3000 }
+    ]
+  },
+
+  rsvp: { enabled: false },
 
   countdown: {
     enabled: true,
