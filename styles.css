@@ -227,13 +227,13 @@ h3 {
 
 .music-gif {
   display: block;
-  width: min(160px, 50vw);
-  max-height: 130px;
+  width: min(96px, 28vw);
+  max-height: 80px;
   object-fit: cover;
   border-radius: 12px;
-  border: 1px solid rgba(12, 16, 20, 0.28);
+  border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.55);
-  box-shadow: 0 6px 14px rgba(12, 16, 20, 0.16);
+  box-shadow: 0 4px 10px rgba(184, 137, 92, 0.15);
 }
 
 .music-fx {
