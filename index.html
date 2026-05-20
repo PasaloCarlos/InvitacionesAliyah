@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loading...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero card">
+      <p class="eyebrow" data-bind="eyebrow"></p>
+      <h1 data-bind="heroTitle"></h1>
+      <p class="subtitle" data-bind="heroSubtitle"></p>
+      <p class="date-pill" data-bind="meetingPoint"></p>
+      <div class="hero-tools" data-section="music">
+        <button id="musicToggle" class="btn btn-music" type="button" data-bind="musicPlayLabel"></button>
+        <div id="musicStage" class="music-stage" aria-hidden="true">
+          <img id="musicGif" class="music-gif" src="" alt="Music gif">
+          <div id="musicFx" class="music-fx">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" data-section="proposal">
+      <h2 data-bind="proposalHeading"></h2>
+      <ol class="timeline" data-stop-list></ol>
+    </section>
+
+    <section class="card rsvp" id="rsvpCard">
+      <h2 data-bind="rsvpHeading"></h2>
+      <div class="actions">
+        <button id="yesBtn" class="btn btn-yes" type="button" data-bind="yesLabel"></button>
+        <button id="noBtn" class="btn btn-no" type="button" data-bind="noLabel"></button>
+      </div>
+      <p id="responseText" class="response" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <audio id="bgMusic" data-audio loop preload="none">
+    <source src="" type="audio/mpeg">
+  </audio>
+
+  <div id="countdownModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="countdownTitle">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Cerrar">x</button>
+      <p class="modal-kicker" data-bind="countdownKicker"></p>
+      <h3 id="countdownTitle" data-bind="countdownTitle"></h3>
+      <img class="modal-photo" data-bind="countdownPhoto" src="" alt="">
+      <p id="modalCountdownText" class="modal-time" data-bind="countdownCalculating"></p>
+    </div>
+  </div>
+
+  <template id="stopTemplate">
+    <li>
+      <article class="parada-card">
+        <h3>Parada <span data-bind-stop="paradaNum"></span>: <span class="sticker parada-pill" data-bind-stop="title"></span></h3>
+        <p data-bind-stop="description"></p>
+        <a data-bind-stop="mapLink" href="" target="_blank" rel="noreferrer"></a>
+        <img class="hover-gif" data-bind-stop="hoverGif" src="" alt="">
+      </article>
+    </li>
+  </template>
+
+  <script src="event.config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
