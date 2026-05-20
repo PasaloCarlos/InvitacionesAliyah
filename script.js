@@ -265,6 +265,11 @@
 
     var gifIndex = 0;
     var gifTimer = null;
+    var partyTimer = null;
+
+    function pickRandomIndex() {
+      return Math.floor(Math.random() * c.music.gifPlaylist.length);
+    }
 
     function setGifFrame(idx) {
       musicGif.src = c.music.gifPlaylist[idx].src + "?v=" + Date.now();
@@ -274,25 +279,49 @@
       var current = c.music.gifPlaylist[gifIndex];
       setGifFrame(gifIndex);
       gifTimer = setTimeout(function () {
-        gifIndex = (gifIndex + 1) % c.music.gifPlaylist.length;
+        gifIndex = pickRandomIndex();
         scheduleNextGif();
       }, current.durationMs);
+    }
+
+    function spawnPartyGif() {
+      var item = c.music.gifPlaylist[pickRandomIndex()];
+      var img = document.createElement("img");
+      img.src = item.src + "?v=" + Date.now();
+      img.alt = "";
+      img.className = "party-gif";
+      img.setAttribute("aria-hidden", "true");
+      // Random position avoiding the edges
+      img.style.left = (5 + Math.random() * 80) + "vw";
+      img.style.top = (10 + Math.random() * 75) + "vh";
+      img.style.width = (110 + Math.random() * 80) + "px";
+      img.style.setProperty("--rot", (-12 + Math.random() * 24) + "deg");
+      document.body.appendChild(img);
+      setTimeout(function () { img.remove(); }, 3200);
+    }
+
+    function schedulePartyGif() {
+      spawnPartyGif();
+      partyTimer = setTimeout(schedulePartyGif, 1600 + Math.random() * 900);
     }
 
     function startGifRotation() {
       stopGifRotation();
       musicStage.classList.add("active");
+      gifIndex = pickRandomIndex();
       scheduleNextGif();
+      schedulePartyGif();
     }
 
     function stopGifRotation() {
       if (gifTimer) { clearTimeout(gifTimer); gifTimer = null; }
+      if (partyTimer) { clearTimeout(partyTimer); partyTimer = null; }
       musicStage.classList.remove("active");
     }
 
     musicGif.addEventListener("error", function () {
       if (c.music.gifPlaylist.length > 1) {
-        gifIndex = (gifIndex + 1) % c.music.gifPlaylist.length;
+        gifIndex = pickRandomIndex();
       }
     });
 

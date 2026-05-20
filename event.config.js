@@ -54,7 +54,13 @@ window.eventConfig = {
     playButtonLabel: "🎉 Dale Play 🎉",
     pauseButtonLabel: "Pausa",
     gifPlaylist: [
-      { src: "assets/dancing-cat-dance.gif", durationMs: 3000 }
+      { src: "assets/dancing-cat-dance.gif", durationMs: 3000 },
+      { src: "assets/cat-cat-love.gif", durationMs: 3000 },
+      { src: "assets/dance-party.gif", durationMs: 3000 },
+      { src: "assets/michi-cat.gif", durationMs: 3000 },
+      { src: "assets/pa-ti-bb.gif", durationMs: 3000 },
+      { src: "assets/sexy-luigi-luigi.gif", durationMs: 3000 },
+      { src: "assets/will-you-be-mine-will-you-be-my-girlfriend.gif", durationMs: 3000 }
     ]
   },
 
