@@ -6,7 +6,7 @@ window.eventConfig = {
     lang: "es",
     pageTitle: "Roadtrip pal cumple de Yoma",
     heroTitle: "Roadtrip de Yoma",
-    heroSubtitle: "Pronto agrego mas spots para que vayan viendo :)",
+    heroSubtitle: "Plan propuesto, sujeto a cambio segun se vaya dando el dia :)",
     eyebrow: "Pal cumple de Yoma",
     meetingPoint: "Domingo 24 de mayo"
   },
