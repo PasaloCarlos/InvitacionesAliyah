@@ -79,13 +79,6 @@ window.eventConfig = {
         mapUrl: "https://maps.app.goo.gl/b1bmzrK2K9gDAQ7Z9",
         mapLinkText: "Abrir el pin",
         hoverGif: null
-      },
-      {
-        title: "La Pared, Patillas (opcional)",
-        description: "SUPER opcional dependiendo de como estamos y la hora. Restaurante al aire libre con una vista hp al lago de Patillas.",
-        mapUrl: "https://maps.app.goo.gl/yQc6TakXp7jJWjQa8",
-        mapLinkText: "Abrir el pin",
-        hoverGif: null
       }
     ]
   },
