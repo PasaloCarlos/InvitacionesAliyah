@@ -44,6 +44,48 @@ window.eventConfig = {
         mapUrl: "https://maps.app.goo.gl/LEByiphFXfDEHKxL9",
         mapLinkText: "Abrir el pin",
         hoverGif: null
+      },
+      {
+        title: "La Parguera, Lajas",
+        description: "Aqui hay pal de spots para chill y comer (si esta muy explotau hay mas sitios).",
+        mapUrl: "https://maps.app.goo.gl/9TfH5s6KhfAR24kb6",
+        mapLinkText: "Abrir el pin",
+        hoverGif: null
+      },
+      {
+        title: "Vista Bahía de Guayanilla",
+        description: "Spot con vista al mar y pa coger fresco.",
+        mapUrl: "https://maps.app.goo.gl/XjSrUw3wqFmCTP17A",
+        mapLinkText: "Abrir el pin",
+        hoverGif: null
+      },
+      {
+        title: "Yaucromatic, Yauco",
+        description: "Para ver casitas pintadas aestetik.",
+        mapUrl: "https://maps.app.goo.gl/zPghsUBGsjG2KkZB9",
+        mapLinkText: "Abrir el pin",
+        hoverGif: null
+      },
+      {
+        title: "Plaza Pública de Ponce",
+        description: "Para caminarla un ratito y ver que es la que hay.",
+        mapUrl: "https://maps.app.goo.gl/F8Ri7zAeZSe8HwYi8",
+        mapLinkText: "Abrir el pin",
+        hoverGif: null
+      },
+      {
+        title: "Punta Pozuelo, Guayama",
+        description: "Aqui hay un paseo lineal con vista a playa y kioskos. Bueno pa descansar de tanto guiar.",
+        mapUrl: "https://maps.app.goo.gl/b1bmzrK2K9gDAQ7Z9",
+        mapLinkText: "Abrir el pin",
+        hoverGif: null
+      },
+      {
+        title: "La Pared, Patillas (opcional)",
+        description: "SUPER opcional dependiendo de como estamos y la hora. Restaurante al aire libre con una vista hp al lago de Patillas.",
+        mapUrl: "https://maps.app.goo.gl/yQc6TakXp7jJWjQa8",
+        mapLinkText: "Abrir el pin",
+        hoverGif: null
       }
     ]
   },
